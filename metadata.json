@@ -1,0 +1,6 @@
+{
+  "name": "DASH ADVENTURE - Sewa Alat Outdoor Gowa Makassar",
+  "description": "Sistem informasi katalog dan pemesanan penyewaan alat outdoor DASH ADVENTURE Parangloe Gowa Makassar. Pilih alat, kalkulasi harga, dan konfirmasi pesan via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
